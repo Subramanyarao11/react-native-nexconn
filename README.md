@@ -109,6 +109,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report security issues privately
   [parity matrix](docs/reference/parity.md).
 - Push needs your own FCM project and APNs key, and physical devices to test.
 
+Maintained by [Subramanya Rao](https://subramanya.tech/).
+
 ## License
 
 [MIT](LICENSE) for this library's code. The Nexconn native SDKs are fetched
